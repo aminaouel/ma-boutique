@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Mina - Accueil</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Rubik:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background">
+ 
+       
+    </div>
+
+    <div class="page-container">
+        
+        <header class="glass-panel header-panel">
+            <nav>
+                <div class="logo-container">
+                    <a href="index.html" class="logo-link"> 
+                        <img src="content/image/logo.png" class="logo" alt="Logo Boutique Mina"> 
+                        <span class="brand-text">Boutique Mina</span>
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html" class="active">Accueil</a>
+                    <a href="content/produits.html">Produits</a>
+                    <a href="content/commande.html">Commander</a>
+                    <a href="content/login.html" class="btn-nav" id="menuAuthBtn">Connexion</a>
+                </div>
+            </nav>
+        </header>
+
+  <main>
+    <style>
+        /* Réduction globale des espacements du main */
+        main {
+            max-width: 1100px; /* Aligne et centre le contenu dans un espace plus élégant */
+            margin: 0 auto;
+            padding: 15px !important;
+        }
+
+        /* 1. Section Hero plus petite */
+        .hero-panel {
+            padding: 20px !important; /* Moins d'espace interne */
+            margin-bottom: 20px !important;
+        }
+
+        .hero-image-wrapper {
+            max-height: 600px;
+            max-width: 500px;
+             /* Réduit la hauteur de la grande image */
+        }
+
+        .hero-content h1 {
+            color: #1a1a1a !important;
+            font-size: 2rem !important; /* Titre plus discret (ex: descendu de 3rem) */
+            margin-bottom: 10px !important;
+        }
+
+        .hero-content p {
+            color: #4a4a4a !important;
+            font-size: 0.95rem !important;
+            margin-bottom: 15px !important;
+            text-align: center;
+        }
+
+        .cta-btn {
+            padding: 10px 24px !important; /* Bouton plus compact */
+            font-size: 0.9rem !important;
+        }
+
+        /* 2. Section Galerie d'Images & Vidéo Réduite */
+        .media-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Aligne proprement les boîtes */
+            gap: 15px !important;
+            margin-bottom: 25px !important;
+        }
+
+        .media-box {
+            height: 220px !important; /* Hauteur harmonisée et fixe pour éviter les décalages */
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .media-box img, .media-box video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Recadre proprement sans déformer */
+        }
+
+        /* 3. Section Contact resserrée */
+        .contact-panel {
+            padding: 20px !important;
+        }
+
+        .contact-panel h2 {
+            font-size: 1.6rem !important;
+            margin-bottom: 15px !impprtant;
+        }
+
+        .contact-container {
+            gap: 20px !important;
+        }
+
+        .contact-info p {
+            margin-bottom: 8px !important;
+            font-size: 0.95rem;
+        }
+
+        .map-link {
+            padding: 10px 15px !important;
+            font-size: 0.9rem !important;
+        }
+        
+        .footer-logo {
+            height: 40px !important;
+            margin-bottom: 10px;
+        }
+    </style>
+
+   <section class="hero-panel glass-panel">
+    <!-- Bloc de gauche : Tout le contenu textuel et le bouton -->
+    <div class="hero-content">
+        <h1>Élégance & Confort Absolu</h1>
+        
+        <p>Découvrez une collection unique pensée pour sublimer votre quotidien avec des pièces tendances et raffinées. Chez Boutique Mina, nous réinventons le vestiaire féminin à travers un équilibre parfait entre confort absolu et élégance intemporelle. Du blazer structuré à la fluidité d'une robe ou d'un ensemble en satin, chaque silhouette est soigneusement sélectionnée pour célébrer votre singularité. Laissez-vous séduire par des pièces versatiles qui traversent les saisons avec audace, et composez une allure moderne qui ne ressemble qu'à vous.</p>
+        
+        <div class="cta-wrapper">
+            <a href="content/produits.html" class="cta-btn">Voir la Collection 🌟</a>
+        </div> 
+    </div>
+
+    <!-- Bloc de droite : L'image de présentation -->
+    <div class="hero-image-wrapper">
+        <img src="content/image/fashion.jpg" alt="Manteau en Laine Long Boutique Mina">
+    </div>
+</section>
+
+    <section class="media-section"> <div class="media-box glass-panel">
+            <img src="content/image/map.png" alt="Plan Boutique Mina">
+        </div>
+        <div class="media-box glass-panel">
+            <img src="content/image/mina.png" alt=" Boutique Mina">
+        </div>
+        <div class="media-box glass-panel">
+            <video src="content/image/video1boutique.mp4" autoplay muted loop playsinline></video>
+        </div>
+    </section>
+
+    <section id="contact" class="glass-panel contact-panel">
+        <img src="content/image/logo.png" class="footer-logo" alt="Boutique Mina">
+        <h2>Une question ? Contacte-nous</h2>
+        <div class="contact-container">
+            <address class="contact-info">
+                <p><strong>Mail :</strong> <a href="mailto:contact2026@boutiquemina.com">contact2026@boutiquemina.com</a></p>
+                <p><strong>Où nous trouver :</strong> Tigzirt, Tizi-Ouzou</p>
+                <p><strong>Tel :</strong> 0600000001 / 0732102312</p>
+            </address>
+            <div class="contact-map">
+                <a href="https://maps.google.com" target="_blank" class="map-link">📍 Cliquer ici pour voir le plan</a>
+            </div>
+        </div>
+    </section>
+</main>
+        <footer class="marble-footer">
+            <div class="footer-content">
+                <img src="content/image/logo.png" class="footer-logo" alt="Boutique Mina">
+                <p>© 2026 Boutique Mina - Tous droits réservés</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="javascript/main.js"></script>
+</body>
+</html>

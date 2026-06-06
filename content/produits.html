@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Mina - Nos Produits</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="products-body">
+
+    <div class="background">
+      
+    </div>
+
+    <div class="page-container">
+        
+        <header class="glass-panel header-panel">
+            <nav>
+                <div class="logo-container">
+                    <a href="../index.html"> 
+                        <img src="image/logo.png" class="logo" alt="Logo Boutique Mina"> 
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <a href="../index.html">Accueil</a>
+                    <a href="produits.html" class="active">Produits</a>
+                    <a href="commande.html">Commander</a>
+                    <button id="authBtn" class="btn-nav">Connexion</button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="products-title-section">
+                <h1>Notre Collection Tendance</h1>
+                <p>Trouvez la pièce parfaite alliant style, élégance et confort absolu.</p>
+            </section>
+
+            <div class="filter-nav" id="filterNavbar">
+                <a href="#catalog-top" class="filter-btn active">Tout voir</a>
+                <a href="#vestes" class="filter-btn">Vestes & Manteaux</a>
+                <a href="#pulls" class="filter-btn">Pulls & Gilets</a>
+                <a href="#chemisiers" class="filter-btn">Chemisiers</a>
+                <a href="#pantalons" class="filter-btn">Pantalons</a>
+                <a href="#robes" class="filter-btn">Robes</a>
+                <a href="#pyjamas" class="filter-btn">Pyjamas</a>
+                <a href="#grande-taille" class="filter-btn">Grande Taille</a>
+                <a href="#maternite" class="filter-btn">Maternité</a>
+            </div>
+
+            <div class="cart-summary-box glass-panel">
+                <p>🛍️ Votre Panier : <strong id="cartCount">0</strong> article(s) | Total : <strong id="cartTotal">0 DA</strong></p>
+            </div>
+
+            <div class="container" id="catalog-top">
+
+                <div class="category-section" id="vestes">
+                    <h2 class="category-title">Vestes & Manteaux</h2>
+                    <section class="products-grid">
+                        <div class="product-card glass-panel" data-id="v1" data-name="Manteau en Laine Long" data-price="12900">
+                            <div class="product-img-box"><img src="image/monteau.PNG" alt="Manteau en Laine Long"></div>
+                            <div class="product-details">
+                                <span class="category">Collection Hiver</span>
+                                <h3>Manteau en Laine Long</h3>
+                                <div class="price-row">
+                                    <span class="price">12 900 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="v2" data-name="Veste en Jean Oversize" data-price="4900">
+                            <div class="product-img-box"><img src="image/jean.PNG" alt="Veste en Jean Oversize"></div>
+                            <div class="product-details">
+                                <span class="category">Casual</span>
+                                <h3>Veste en Jean Oversize</h3>
+                                <div class="price-row">
+                                    <span class="price">4 900 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="v3" data-name="Blazer Ajusté Noir" data-price="5900">
+                            <div class="product-img-box"><img src="image/blazer.PNG" alt="Blazer Ajusté Noir"></div>
+                            <div class="product-details">
+                                <span class="category">Classic</span>
+                                <h3>Blazer Ajusté Noir</h3>
+                                <div class="price-row">
+                                    <span class="price">5 900 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="v4" data-name="Veste en Cuir Perfecto" data-price="8900">
+                            <div class="product-img-box"><img src="image/Veste en Cuir Perfecto.PNG" alt="Veste en Cuir Perfecto"></div>
+                            <div class="product-details">
+                                <span class="category">Rock & Casual</span>
+                                <h3>Veste en Cuir Perfecto</h3>
+                                <div class="price-row">
+                                    <span class="price">8 800 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="v5" data-name="Trench-Coat Classique" data-price="7500">
+                            <div class="product-img-box"><img src="image/Trench-Coat Classique.PNG" alt="Trench-Coat Classique"></div>
+                            <div class="product-details">
+                                <span class="category">Classic</span>
+                                <h3>Trench-Coat Classique</h3>
+                                <div class="price-row">
+                                    <span class="price">7 500 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="v6" data-name="Doudoune Matelassée" data-price="6900">
+                            <div class="product-img-box"><img src="image/Doudoune Matelassée.PNG" alt="Doudoune Matelassée"></div>
+                            <div class="product-details">
+                                <span class="category">Collection Hiver</span>
+                                <h3>Doudoune Matelassée</h3>
+                                <div class="price-row">
+                                    <span class="price">6 900 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="v7" data-name="Veste Bomber Streetwear" data-price="4500">
+                            <div class="product-img-box"><img src="image/Veste Bomber Streetwear.PNG" alt="Veste Bomber Streetwear"></div>
+                            <div class="product-details">
+                                <span class="category">Urban</span>
+                                <h3>Veste Bomber Streetwear</h3>
+                                <div class="price-row">
+                                    <span class="price">4 500 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="v8" data-name="Cardigan Long en Maille" data-price="3900">
+                            <div class="product-img-box"><img src="image/Cardigan Long en Maille.PNG" alt="Cardigan Long en Maille"></div>
+                            <div class="product-details">
+                                <span class="category">Casual</span>
+                                <h3>Cardigan Long en Maille</h3>
+                                <div class="price-row">
+                                    <span class="price">3 900 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="category-section" id="pulls">
+                    <h2 class="category-title">Pulls & Gilets</h2>
+                    <p style="text-align: center; color: rgba(255,255,255,0.7); padding: 20px;">Les articles de cette catégorie seront bientôt disponibles ✨</p>
+                </div>
+
+                <div class="category-section" id="robes">
+                    <h2 class="category-title">Robes</h2>
+                    <section class="products-grid">
+                        <div class="product-card glass-panel" data-id="r1" data-name="Robe Pull en Maille" data-price="4500">
+                            <div class="product-img-box"><img src="image/Robe Pull en Maille.PNG" alt="Robe Pull en Maille"></div>
+                            <div class="product-details">
+                                <span class="category">Cozy Cozy</span>
+                                <h3>Robe Pull en Maille</h3>
+                                <div class="price-row">
+                                    <span class="price">4 500 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="r2" data-name="Robe Satinée Émeraude" data-price="6800">
+                            <div class="product-img-box"><img src="image/Robe Satinée Émeraude.PNG" alt="Robe Satinée Émeraude"></div>
+                            <div class="product-details">
+                                <span class="category">Evening Luxury</span>
+                                <h3>Robe Satinée Émeraude</h3>
+                                <div class="price-row">
+                                    <span class="price">6 800 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="r3" data-name="Robe Fleurie Bohème" data-price="5200">
+                            <div class="product-img-box"><img src="image\robefleuri.PNG" alt="Robe Fleurie Bohème"></div>
+                            <div class="product-details">
+                                <span class="category">Spring Collection</span>
+                                <h3>Robe Fleurie Bohème</h3>
+                                <div class="price-row">
+                                    <span class="price">5 200 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="category-section" id="chemisiers">
+                    <h2 class="category-title">Chemisiers</h2>
+                    <section class="products-grid">
+                        <div class="product-card glass-panel" data-id="c1" data-name="Chemisier Satiné Fluide" data-price="3400">
+                            <div class="product-img-box"><img src="image/chmssatin.PNG" alt="Chemisier Satiné Fluide"></div>
+                            <div class="product-details">
+                                <span class="category">Office Style</span>
+                                <h3>Chemisier Satiné Fluide</h3>
+                                <div class="price-row">
+                                    <span class="price">3 400 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="c2" data-name="Blouse en Dentelle Blanche" data-price="3800">
+                            <div class="product-img-box"><img src="image\Chemisier en Dentelle Chic.PNG" alt="Blouse en Dentelle Blanche"></div>
+                            <div class="product-details">
+                                <span class="category">Romantic</span>
+                                <h3>Blouse en Dentelle Blanche</h3>
+                                <div class="price-row">
+                                    <span class="price">3 800 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="category-section" id="pantalons">
+                    <h2 class="category-title">Pantalons</h2>
+                    <section class="products-grid">
+                        <div class="product-card glass-panel" data-id="p1" data-name="Jean Mom Taille Haute" data-price="3900">
+                            <div class="product-img-box"><img src="image/pontallon.PNG" alt="Jean Mom Taille Haute"></div>
+                            <div class="product-details">
+                                <span class="category">Classic Denim</span>
+                                <h3>Jean Mom Taille Haute</h3>
+                                <div class="price-row">
+                                    <span class="price">3 900 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="category-section" id="pyjamas">
+                    <h2 class="category-title">Pyjamas</h2>
+                    <section class="products-grid">
+                        <div class="product-card glass-panel" data-id="py1" data-name="Pyjama Satin 3 Pièces" data-price="4800">
+                            <div class="product-img-box"><img src="image\pyjamasatin.jfif" alt="Pyjama Satin 3 Pièces"></div>
+                            <div class="product-details">
+                                <span class="category">Night Wear</span>
+                                <h3>Pyjama Satin </h3>
+                                <div class="price-row">
+                                    <span class="price">4 800 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+                </div>
+
+                <div class="category-section" id="grande-taille">
+                    <h2 class="category-title">Grande Taille</h2>
+                    <section class="products-grid">
+                        <div class="product-card glass-panel" data-id="g1" data-name="Tunique Fluide Élégante" data-price="3200">
+                            <div class="product-img-box"><img src="image\Tunique Fluide Évasée.PNG" alt="Tunique Fluide Élégante"></div>
+                            <div class="product-details">
+                                <span class="category">Curvy Style</span>
+                                <h3>Tunique Fluide Élégante</h3>
+                                <div class="price-row">
+                                    <span class="price">3 200 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="g2" data-name="Robe Maxi Confort" data-price="5500">
+                            <div class="product-img-box"><img src="image\robegrande.PNG" alt="Robe Maxi Confort"></div>
+                            <div class="product-details">
+                                <span class="category">Curvy Style</span>
+                                <h3>Robe Maxi Confort</h3>
+                                <div class="price-row">
+                                    <span class="price">5 500 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="category-section" id="maternite">
+                    <h2 class="category-title">Maternité</h2>
+                    <section class="products-grid">
+                        <div class="product-card glass-panel" data-id="m1" data-name="Robe Maternité Plissée" data-price="5800">
+                            <div class="product-img-box"><img src="image\robemamaplisse.PNG" alt="Robe Maternité Plissée"></div>
+                            <div class="product-details">
+                                <span class="category">Mama Cozy</span>
+                                <h3>Robe Maternité Plissée</h3>
+                                <div class="price-row">
+                                    <span class="price">5 800 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-card glass-panel" data-id="m3" data-name="Legging Maternité Confort" data-price="2800">
+                            <div class="product-img-box"><img src="image\Legging Maternité Confort.PNG" alt="Legging Maternité Confort"></div>
+                            <div class="product-details">
+                                <span class="category">Mama Cozy</span>
+                                <h3>Legging Maternité Confort</h3>
+                                <div class="price-row">
+                                    <span class="price">2 800 DA</span>
+                                    <button class="buy-btn add-to-cart-btn">Ajouter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="marble-footer">
+            <div class="footer-content">
+                <img src="image/logo.png" class="footer-logo" alt="Boutique Mina">
+                <p>© 2026 Boutique Mina - Tous droits réservés</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="../javascript/auth.js"></script>
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/products.js"></script>
+</body>
+</html>

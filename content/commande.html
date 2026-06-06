@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Mina - Passer Commande</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Rubik:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Vidéo de fond globale -->
+    <div class="background">
+        
+    </div>
+
+    <div class="page-container">
+        
+        <!-- En-tête / Navigation -->
+        <header class="glass-panel header-panel">
+            <nav>
+                <div class="logo-container">
+                    <a href="../index.html"> 
+                        <img src="image/logo.png" class="logo" alt="Logo Boutique Mina"> 
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <a href="../index.html">Accueil</a>
+                    <a href="produits.html">Produits</a>
+                    <a href="commande.html" class="active">Commander</a>
+                    <button id="menuAuthBtn" class="btn-nav">Connexion</button>
+                </div>
+            </nav>
+        </header>
+<!-- Contenu Principal -->
+        <main class="order-main">
+            <!-- Styles spécifiques pour intégrer et teinter la vidéo en rose -->
+            <style>
+                .order-media-section {
+                    margin-top: 20px;
+                    padding: 20px !important;
+                    text-align: center;
+                }
+                
+                .order-video-wrapper {
+                    position: relative;
+                    width: 100%;
+                    max-width: 500px; /* Taille compacte pour ne pas surcharger la page de commande */
+                    height: 250px;
+                    margin: 0 auto 20px auto; /* Ajout d'une marge en bas pour espacer les images */
+                    border-radius: 12px;
+                    overflow: hidden;
+                    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+                }
+
+                .order-video-wrapper video {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+
+                /* Calque de superposition rose pour la vidéo */
+                .order-video-overlay {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(244, 143, 177, 0.4) !important; /* Rose délicat */
+                    mix-blend-mode: overlay !important;
+                    pointer-events: none;
+                    z-index: 1;
+                }
+
+                /* Alignement et taille des grands logos circulaires sous la vidéo */
+                .order-logos-container {
+                    display: flex;
+                    justify-content: center;
+                    gap: 25px; /* Espace légèrement élargi pour s'adapter à la nouvelle taille */
+                    margin-top: 20px;
+                }
+
+                .order-logos-container img {
+                    width: 250px; /* Taille agrandie pour mettre en valeur vos logos */
+                    height: 250px; /* Hauteur identique pour conserver un cercle parfait */
+                    object-fit: cover; /* Empêche la déformation de l'image à l'intérieur du cercle */
+                    border-radius: 50%; /* Maintient la forme parfaitement circulaire */
+                    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Ombre légèrement accentuée */
+                    border: 2px solid rgba(255, 255, 255, 0.5); /* Optionnel : une fine bordure claire élégante */
+                }
+            </style>
+
+            <!-- Section Formulaire de Commande -->
+            <section class="order-section glass-panel">
+                <h2>Finaliser votre commande ✨</h2>
+                <div id="order-message" style="margin-bottom: 15px; font-weight: bold; text-align: center;"></div>
+
+                <form id="order-form" class="order-form">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="order-name">Nom complet</label>
+                            <input type="text" id="order-name" required placeholder="Ex: Amina">
+                        </div>
+                        <div class="form-group">
+                            <label for="order-phone">Numéro de téléphone</label>
+                            <input type="tel" id="order-phone" required placeholder="Ex: 0550XXXXXX">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-summary">Résumé de vos achats</label>
+                        <textarea id="order-summary" rows="3" readonly style="background: #eee; cursor: not-allowed;"></textarea>
+                    </div>
+
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="order-size">Taille</label>
+                            <select id="order-size" required>
+                                <option value="S">S</option>
+                                <option value="M">M</option>
+                                <option value="L">L</option>
+                                <option value="XL">XL</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="order-wilaya">Wilaya de livraison</label>
+                            <input type="text" id="order-wilaya" required placeholder="Ex: Tizi-Ouzou">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-address">Adresse exacte (Commune / Quartier)</label>
+                        <textarea id="order-address" rows="2" placeholder="Votre adresse complète" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-order-btn">Confirmer ma commande 🛍️</button>
+                </form>
+            </section>
+
+            <!-- Section Vidéo avec filtre Rose et Logos intégrés -->
+            <section class="order-media-section glass-panel">
+                <div class="order-video-wrapper">
+                    <div class="order-video-overlay"></div>
+                    <video src="image\video3.mp4" autoplay muted loop playsinline></video>
+                </div>
+                
+                <!-- Conteneur pour les deux images alignées proprement -->
+                <div class="order-logos-container">
+                    <img src="image/logoo.jpg" alt="Logo de la marque">
+                    <img src="image/logo1.jpg" alt="Logo secondaire">
+                </div>
+            </section>
+        </main>
+
+        <!-- Pied de page -->
+        <footer class="marble-footer">
+            <div class="footer-content">
+                <img src="image/logo.png" class="footer-logo" alt="Boutique Mina">
+                <p>© 2026 Boutique Mina - Tous droits réservés</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Scripts JavaScript -->
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/commande.js"></script>
+</body>
+</html>

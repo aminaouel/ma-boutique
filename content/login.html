@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Mina - Connexion & Inscription</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Rubik:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background">
+
+    </div>
+
+    <div class="page-container">
+        
+        <header class="glass-panel header-panel">
+            <nav>
+                <div class="logo-container">
+                    <a href="../index.html"> 
+                        <img src="image/logo.png" class="logo" alt="Logo Boutique Mina"> 
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <a href="../index.html">Accueil</a>
+                    <a href="produits.html">Products</a>
+                    <a href="commande.html">Commander</a>
+                    <a href="login.html" class="btn-nav active" id="menuAuthBtn">Connexion</a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="auth-main">
+            <section class="auth-section glass-panel">
+                
+                <div class="auth-tabs">
+                    <button class="tab-btn active" id="tab-login">Se connecter</button>
+                    <button class="tab-btn" id="tab-register">Créer un compte</button>
+                </div>
+
+                <div id="auth-message" style="margin-bottom: 15px; font-weight: bold; text-align: center;"></div>
+
+                <form id="login-form" class="auth-form active">
+                    <p class="auth-subtitle">Ravi de vous revoir ! Connectez-vous à votre espace.</p>
+                    <div class="form-group">
+                        <label for="login-email">Adresse e-mail</label>
+                        <input type="email" id="login-email" required placeholder="Ex: amina@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Mot de passe</label>
+                        <input type="password" id="login-password" required placeholder="Votre mot de passe">
+                    </div>
+                    <button type="submit" class="auth-btn">Se connecter ✨</button>
+                </form>
+
+                <form id="register-form" class="auth-form">
+                    <p class="auth-subtitle">Rejoignez le club Boutique Mina.</p>
+                    <div class="form-group">
+                        <label for="reg-name">Nom complet (Lettres uniquement)</label>
+                        <input type="text" id="reg-name" required placeholder="Ex: Amina">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Adresse e-mail</label>
+                        <input type="email" id="reg-email" required placeholder="Ex: amina@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-phone">Numéro de téléphone (Algérie)</label>
+                        <input type="tel" id="reg-phone" required placeholder="Ex: 0550XXXXXX">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Mot de passe (Min. 6 caractères)</label>
+                        <input type="password" id="reg-password" required placeholder="Créez un mot de passe">
+                    </div>
+                    <button type="submit" class="auth-btn">Créer mon compte 🛍️</button>
+                </form>
+
+            </section>
+        </main>
+
+        <footer class="marble-footer">
+            <div class="footer-content">
+                <img src="image/logo.png" class="footer-logo" alt="Boutique Mina">
+                <p>© 2026 Boutique Mina - Tous droits réservés</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/auth.js"></script>
+</body>
+</html>
